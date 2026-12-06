@@ -35,7 +35,8 @@ wrong ([`Official Notebooks/GRAD_CAM.ipynb`](Official%20Notebooks/GRAD_CAM.ipynb
 
 ## Results
 
-These scores are on a held-out stratified test split of the cleaned data: 2,391 images, never used for training.
+These scores are on our own held-out stratified test split of the cleaned data: 2,391 images, never used for training.
+The final course ranking was computed on Kaggle, on a separate hidden test set that we never had access to.
 
 | Model | Test accuracy | Macro F1 |
 |---|---|---|
